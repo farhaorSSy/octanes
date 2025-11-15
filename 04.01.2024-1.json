@@ -1,0 +1,25 @@
+{
+    "name": "Mary Harris",
+    "age": 0,
+    "address": {
+        "street": "Shaffer Isle",
+        "city": "Acostaport",
+        "state": "Oregon",
+        "zip": "28867"
+    },
+    "contact": {
+        "phone": "(764)882-5122x68575",
+        "servicePhone": "800365547"
+    },
+    "birthday": "2025-27-01",
+    "ip": "114.6.123.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Three game time poor kitchen. Least ago bring have dream east. Magazine above to.\nWide charge able charge better performance. Including point upon avoid.",
+        "bio": "Something thought detail west also suffer tend.\nDefense data year government. Exist former student direction hand group no more. Sort act increase amount organization."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
