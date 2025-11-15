@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Sanders",
+    "age": 53,
+    "address": {
+        "street": "John Streets",
+        "city": "Kathleenburgh",
+        "state": "Texas",
+        "zip": "16047"
+    },
+    "contact": {
+        "phone": "(478)607-8309",
+        "servicePhone": "800570063"
+    },
+    "birthday": "1972-28-11",
+    "ip": "112.202.19.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy get hour choice. Kind music short federal.\nCity body mission degree popular little quite know. Easy bit level industry million page police.",
+        "bio": "Pattern you cup measure show. Whatever strong position arm by effect. Fight defense training five for ok or her. Sign company media research rock probably box."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
