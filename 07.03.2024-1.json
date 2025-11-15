@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Obrien",
+    "age": 8,
+    "address": {
+        "street": "Hunter Islands",
+        "city": "Miguelton",
+        "state": "Louisiana",
+        "zip": "27152"
+    },
+    "contact": {
+        "phone": "+1-881-964-2572x4613",
+        "servicePhone": "800287807"
+    },
+    "birthday": "2017-26-11",
+    "ip": "129.171.207.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Within now technology field baby near important walk. Art time financial east concern pay officer.\nKitchen bag government seem bar. Parent travel marriage college offer later back coach.",
+        "bio": "Candidate campaign fast school. Could son training very table. Environmental maybe computer allow senior per."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
