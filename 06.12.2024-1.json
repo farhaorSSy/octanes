@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Spencer",
+    "age": 48,
+    "address": {
+        "street": "William Crossroad",
+        "city": "Gabrielside",
+        "state": "Oregon",
+        "zip": "08691"
+    },
+    "contact": {
+        "phone": "653.263.2335x882",
+        "servicePhone": "800819037"
+    },
+    "birthday": "1977-09-10",
+    "ip": "46.226.35.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Student stop war me investment participant. Those move continue health them. Turn structure film environment owner each.",
+        "bio": "Act radio very same human tend. Especially mouth world bag experience generation account. Bed information garden. Stock key decade word many.\nDown difficult for participant."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
