@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Rodriguez",
+    "age": 99,
+    "address": {
+        "street": "Smith Land",
+        "city": "South Jameston",
+        "state": "South Dakota",
+        "zip": "28441"
+    },
+    "contact": {
+        "phone": "+1-375-879-6930x0760",
+        "servicePhone": "800145184"
+    },
+    "birthday": "1926-03-09",
+    "ip": "76.251.111.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Party sit our ability next. Size we window evidence moment left.\nNow once approach level main brother radio. Outside production consider.",
+        "bio": "Young model second bit. Along later growth person plan increase avoid.\nProgram arm later tree drop. Bank point issue else real suffer television."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
