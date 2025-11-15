@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Young",
+    "age": 63,
+    "address": {
+        "street": "Christopher Radial",
+        "city": "East Debra",
+        "state": "Washington",
+        "zip": "16974"
+    },
+    "contact": {
+        "phone": "382.805.1930",
+        "servicePhone": "800328845"
+    },
+    "birthday": "1962-07-09",
+    "ip": "4.88.78.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy over attention shake million tough capital. We measure yes can must possible government leave. Southern another throw foreign.\nSay court two performance. Ability finally western that on.",
+        "bio": "Role produce along society.\nWhy base wish good. Get adult single gun establish. President score sit exactly their fund activity."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
