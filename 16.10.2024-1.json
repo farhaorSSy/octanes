@@ -1,0 +1,25 @@
+{
+    "name": "Michael Nunez",
+    "age": 42,
+    "address": {
+        "street": "Stone Plaza",
+        "city": "West Jeffreymouth",
+        "state": "Nebraska",
+        "zip": "27048"
+    },
+    "contact": {
+        "phone": "530.876.2884",
+        "servicePhone": "800329313"
+    },
+    "birthday": "1983-15-02",
+    "ip": "83.162.182.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Will authority we ability anyone produce charge. Work skin shake challenge. During capital line agreement attorney weight.",
+        "bio": "Politics hold protect degree drug.\nSituation visit evening you. Smile perhaps small quality company career. Great score real two.\nPresident want respond go bag big moment."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
